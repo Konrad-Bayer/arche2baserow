@@ -2,13 +2,93 @@
 @prefix acdhi: <https://id.acdh.oeaw.ac.at/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+<https://d-nb.info/gnd/103336522X> a acdh:Person ;
+    acdh:hasFirstName "Giovanni"@und ;
+    acdh:hasLastName "Blumer"@und ;
+    acdh:hasTitle "Giovanni Blumer"@und .
+
+<https://d-nb.info/gnd/105573922> a acdh:Person ;
+    acdh:hasFirstName "Wolfgang"@und ;
+    acdh:hasLastName "Fietkau"@und ;
+    acdh:hasTitle "Wolfgang Fietkau"@und .
+
+<https://d-nb.info/gnd/1073078450> a acdh:Organisation ;
+    acdh:hasTitle "Gerhardt Verlag"@de .
+
+<https://d-nb.info/gnd/109101278> a acdh:Person ;
+    acdh:hasFirstName "Christian"@und ;
+    acdh:hasLastName "Chruxin"@und ;
+    acdh:hasTitle "Christian Chruxin"@und .
+
+<https://d-nb.info/gnd/116469986> a acdh:Person ;
+    acdh:hasFirstName "Otto"@und ;
+    acdh:hasLastName "Breicha"@und ;
+    acdh:hasTitle "Otto Breicha"@und .
+
+<https://d-nb.info/gnd/118830848> a acdh:Person ;
+    acdh:hasFirstName "Hubert"@und ;
+    acdh:hasLastName "Aratym"@und ;
+    acdh:hasTitle "Hubert Aratym"@und .
+
+<https://d-nb.info/gnd/119027569> a acdh:Person ;
+    acdh:hasFirstName "Peter"@und ;
+    acdh:hasLastName "Kubelka"@und ;
+    acdh:hasTitle "Peter Kubelka"@und .
+
+<https://d-nb.info/gnd/120634643> a acdh:Person ;
+    acdh:hasFirstName "SamsonD."@und ;
+    acdh:hasLastName "Sauerbier"@und ;
+    acdh:hasTitle "Samson D. Sauerbier"@und .
+
+<https://d-nb.info/gnd/141798920> a acdh:Person ;
+    acdh:hasFirstName "René"@und ;
+    acdh:hasLastName "Simmen"@und ;
+    acdh:hasTitle "René Simmen"@und .
+
+<https://d-nb.info/gnd/14318072X> a acdh:Person ;
+    acdh:hasFirstName "Renate"@und ;
+    acdh:hasLastName "Gerhardt"@und ;
+    acdh:hasTitle "Renate Gerhardt"@und .
+
+acdhi:josephpatsack a acdh:Person ;
+    acdh:hasFirstName "Josef"@und ;
+    acdh:hasLastName "Pazak"@und ;
+    acdh:hasTitle "Josef Pazak"@und .
+
+<http://www.wikidata.org/entity/Q133821035> a acdh:Organisation ;
+    acdh:hasTitle "Bundesministerium für Wohnen, Kunst, Kultur, Medien und Sport"@de .
+
+<http://www.wikidata.org/entity/Q1768060> a acdh:Organisation ;
+    acdh:hasTitle "Times Literary Supplement"@en .
+
+<https://d-nb.info/gnd/130062359> a acdh:Person ;
+    acdh:hasFirstName "Thomas"@und ;
+    acdh:hasLastName "Eder"@und ;
+    acdh:hasTitle "Thomas Eder"@und ;
+    acdh:isMemberOf acdhi:azbl .
+
+acdhi:renateganser a acdh:Person ;
+    acdh:hasFirstName "Renate"@und ;
+    acdh:hasLastName "Ganser"@und ;
+    acdh:hasTitle "Renate Ganser"@und .
+
 <https://d-nb.info/gnd/118764195> a acdh:Person ;
     acdh:hasFirstName "Otto"@und ;
     acdh:hasLastName "Walter"@und ;
     acdh:hasTitle "Otto Walter"@und .
 
+<https://d-nb.info/gnd/137416342> a acdh:Person ;
+    acdh:hasFirstName "TheanChie"@und ;
+    acdh:hasLastName "Chan"@und ;
+    acdh:hasTitle "Thean Chie Chan"@und .
+
 <https://d-nb.info/gnd/18951-0> a acdh:Organisation ;
     acdh:hasTitle "Städtische Büchereien Dortmund"@de .
+
+acdhi:christabreicha a acdh:Person ;
+    acdh:hasFirstName "Christa"@und ;
+    acdh:hasLastName "Breicha"@und ;
+    acdh:hasTitle "Christa Breicha"@und .
 
 <https://sws.geonames.org/11819588/> a acdh:Place ;
     acdh:hasTitle "Vorderdruck"@de .
@@ -74,6 +154,28 @@
 
 <https://d-nb.info/gnd/1391068998> a acdh:Organisation ;
     acdh:hasTitle "Eröffnungen"@de .
+
+<https://d-nb.info/gnd/2069287-0> a acdh:Organisation ;
+    acdh:hasTitle "Walter Verlag"@de .
+
+acdhi:egonkollitsch a acdh:Person ;
+    acdh:hasFirstName "Egon"@und ;
+    acdh:hasLastName "Kollitsch"@und ;
+    acdh:hasTitle "Egon Kollitsch"@und .
+
+acdhi:ernikollitsch a acdh:Person ;
+    acdh:hasFirstName "Erni"@und ;
+    acdh:hasLastName "Kollitsch"@und ;
+    acdh:hasTitle "Erni Kollitsch"@und .
+
+<http://www.wikidata.org/entity/Q106314450> a acdh:Organisation ;
+    acdh:hasTitle "Wort in der Zeit"@de .
+
+<https://d-nb.info/gnd/1011859-7> a acdh:Organisation ;
+    acdh:hasTitle "Schweizerischer Werkbund"@de .
+
+<https://d-nb.info/gnd/10140798-1> a acdh:Organisation ;
+    acdh:hasTitle "Deutsche Nationalbibliothek"@de .
 
 <https://d-nb.info/gnd/118536133> a acdh:Person ;
     acdh:hasFirstName "Gerhard"@und ;
@@ -285,6 +387,11 @@ acdhi:eckhartlautenschlager a acdh:Person ;
     acdh:hasLastName "Lautenschlager"@und ;
     acdh:hasTitle "Eckhart Lautenschlager"@und .
 
+acdhi:renesigel a acdh:Person ;
+    acdh:hasFirstName "René"@und ;
+    acdh:hasLastName "Sigel"@und ;
+    acdh:hasTitle "René Sigel"@und .
+
 <https://sws.geonames.org/2775020/> a acdh:Place ;
     acdh:hasTitle "Judenburg"@de .
 
@@ -317,6 +424,9 @@ acdhi:werkstatt-schlemmer a acdh:Organisation ;
 <https://sws.geonames.org/2779669/> a acdh:Place ;
     acdh:hasTitle "Feldkirchen"@de .
 
+<http://www.wikidata.org/entity/Q55421334> a acdh:Organisation ;
+    acdh:hasTitle "Konrad Fischer Galerie"@de .
+
 <https://d-nb.info/gnd/104972061X> a acdh:Person ;
     acdh:hasFirstName "Helgard"@und ;
     acdh:hasLastName "Kremin"@und ;
@@ -326,6 +436,11 @@ acdhi:werkstatt-schlemmer a acdh:Organisation ;
     acdh:hasFirstName "Peter"@und ;
     acdh:hasLastName "Henisch"@und ;
     acdh:hasTitle "Peter Henisch"@und .
+
+<https://d-nb.info/gnd/1247774503> a acdh:Person ;
+    acdh:hasFirstName "Georg"@und ;
+    acdh:hasLastName "Fritsch"@und ;
+    acdh:hasTitle "Georg Fritsch"@und .
 
 acdhi:alpha-verlag a acdh:Organisation ;
     acdh:hasTitle "Alpha Verlag"@de .
@@ -347,11 +462,42 @@ acdhi:alpha-verlag a acdh:Organisation ;
 <https://sws.geonames.org/2778067/> a acdh:Place ;
     acdh:hasTitle "Graz"@de .
 
+<https://d-nb.info/gnd/123821762> a acdh:Person ;
+    acdh:hasFirstName "Nora"@und ;
+    acdh:hasLastName "Gomringer"@und ;
+    acdh:hasTitle "Nora Gomringer"@und .
+
 <https://d-nb.info/gnd/1387847872> a acdh:Organisation ;
     acdh:hasTitle "Tschudy Verlag"@de .
 
+<https://d-nb.info/gnd/16323470-X> a acdh:Organisation ;
+    acdh:hasTitle "Fondazione Il Giardino di Daniel Spoerri"@de .
+
 <https://d-nb.info/gnd/7674-0> a acdh:Organisation ;
     acdh:hasTitle "Deutsche Bibliothek Frankfurt"@de .
+
+acdhi:barbaraachleitner a acdh:Person ;
+    acdh:hasFirstName "Barbara"@und ;
+    acdh:hasLastName "Achleitner"@und ;
+    acdh:hasTitle "Barbara Achleitner"@und .
+
+acdhi:carolinawuerthle a acdh:Person ;
+    acdh:hasFirstName "Carolina"@und ;
+    acdh:hasLastName "Wuerthle"@und ;
+    acdh:hasTitle "Carolina Wuerthle"@und .
+
+acdhi:salomestauffer a acdh:Person ;
+    acdh:hasFirstName "Salome"@und ;
+    acdh:hasLastName "Stauffer"@und ;
+    acdh:hasTitle "Salome Stauffer"@und .
+
+acdhi:violettegarnier a acdh:Person ;
+    acdh:hasFirstName "Violette"@und ;
+    acdh:hasLastName "Garnier"@und ;
+    acdh:hasTitle "Violette Garnier"@und .
+
+<https://d-nb.info/gnd/1033933-4> a acdh:Organisation ;
+    acdh:hasTitle "Forum Stadtpark"@de .
 
 <https://d-nb.info/gnd/1072925672> a acdh:Organisation ;
     acdh:hasTitle "Ferdinand Kleinmayr Verlag"@de .
@@ -373,6 +519,21 @@ acdhi:alpha-verlag a acdh:Organisation ;
 <https://d-nb.info/gnd/2020099-7> a acdh:Organisation ;
     acdh:hasTitle "Rias Radiosender Berlin"@de .
 
+acdhi:evabense a acdh:Person ;
+    acdh:hasFirstName "Eva"@und ;
+    acdh:hasLastName "Bense"@und ;
+    acdh:hasTitle "Eva Bense"@und .
+
+acdhi:lianefrischenschlager a acdh:Person ;
+    acdh:hasFirstName "Liane"@und ;
+    acdh:hasLastName "Frischenschlager"@und ;
+    acdh:hasTitle "Liane Frischenschlager"@und .
+
+acdhi:silardisaak a acdh:Person ;
+    acdh:hasFirstName "Silard"@und ;
+    acdh:hasLastName "Isaak"@und ;
+    acdh:hasTitle "Silard Isaak"@und .
+
 <https://sws.geonames.org/2774326/> a acdh:Place ;
     acdh:hasTitle "Klagenfurt"@de .
 
@@ -391,6 +552,21 @@ acdhi:arlettebarre a acdh:Person ;
     acdh:hasFirstName "Arlette"@und ;
     acdh:hasLastName "Barré"@und ;
     acdh:hasTitle "Arlette Barré"@und .
+
+acdhi:edithschreiber a acdh:Person ;
+    acdh:hasFirstName "Edith"@und ;
+    acdh:hasLastName "Schreiber"@und ;
+    acdh:hasTitle "Edith Schreiber"@und .
+
+acdhi:irmgardhaeberlebubb a acdh:Person ;
+    acdh:hasFirstName "Irmgard"@und ;
+    acdh:hasLastName "Häberle-Bubb"@und ;
+    acdh:hasTitle "Irmgard Häberle-Bubb"@und .
+
+acdhi:salomeakermann a acdh:Person ;
+    acdh:hasFirstName "Salome"@und ;
+    acdh:hasLastName "Akermann"@und ;
+    acdh:hasTitle "Salome Akermann"@und .
 
 <https://sws.geonames.org/2911298/> a acdh:Place ;
     acdh:hasTitle "Hamburg"@de .
@@ -414,6 +590,16 @@ acdhi:arlettebarre a acdh:Person ;
 acdhi:reuss-gueterdirektion a acdh:Organisation ;
     acdh:hasTitle "Reuss'sche Güterdirektion"@de .
 
+<http://www.wikidata.org/entity/Q130253294> a acdh:Person ;
+    acdh:hasFirstName "Peter"@und ;
+    acdh:hasLastName "Schweiger"@und ;
+    acdh:hasTitle "Peter Schweiger"@und .
+
+acdhi:babetteklemmer a acdh:Person ;
+    acdh:hasFirstName "Babette"@und ;
+    acdh:hasLastName "Klemmer"@und ;
+    acdh:hasTitle "Babette Klemmer"@und .
+
 <https://d-nb.info/gnd/2007965-5> a acdh:Organisation ;
     acdh:hasTitle "Deutsche Schillergesellschaft"@de .
 
@@ -424,6 +610,11 @@ acdhi:maschawossilus a acdh:Person ;
 
 <https://d-nb.info/gnd/1008658-4> a acdh:Organisation ;
     acdh:hasTitle "Radio Bremen"@de .
+
+acdhi:heiditomiak a acdh:Person ;
+    acdh:hasFirstName "Heidi"@und ;
+    acdh:hasLastName "Tomiak"@und ;
+    acdh:hasTitle "Heidi Tomiak"@und .
 
 acdhi:heinznoah a acdh:Person ;
     acdh:hasFirstName "Heinz"@und ;
@@ -446,8 +637,18 @@ acdhi:heinznoah a acdh:Person ;
 <https://d-nb.info/gnd/10078672-8> a acdh:Organisation ;
     acdh:hasTitle "Piper Verlag"@de .
 
+<https://d-nb.info/gnd/1213265274> a acdh:Person ;
+    acdh:hasFirstName "Julian"@und ;
+    acdh:hasLastName "Kolleritsch"@und ;
+    acdh:hasTitle "Julian Kolleritsch"@und .
+
 <https://d-nb.info/gnd/113626-4> a acdh:Organisation ;
     acdh:hasTitle "Kyklos Presse"@de .
+
+acdhi:charlottezetterberg a acdh:Person ;
+    acdh:hasFirstName "Charlotte"@und ;
+    acdh:hasLastName "Zetterberg"@und ;
+    acdh:hasTitle "Charlotte Zetterberg"@und .
 
 acdhi:mariababos a acdh:Person ;
     acdh:hasFirstName "Maria"@und ;
@@ -484,6 +685,11 @@ acdhi:mariababos a acdh:Person ;
 <https://sws.geonames.org/2692969/> a acdh:Place ;
     acdh:hasTitle "Malmö"@sv .
 
+<https://d-nb.info/gnd/14324812X> a acdh:Person ;
+    acdh:hasFirstName "Immo"@und ;
+    acdh:hasLastName "Hilbinger"@und ;
+    acdh:hasTitle "Immo Hilbinger"@und .
+
 <https://d-nb.info/gnd/1023559056> a acdh:Person ;
     acdh:hasFirstName "Achim"@und ;
     acdh:hasLastName "Dehne"@und ;
@@ -510,6 +716,9 @@ acdhi:ginasedlaczek a acdh:Person ;
     acdh:hasLastName "Sedlaczek"@und ;
     acdh:hasTitle "Gina Sedlaczek"@und .
 
+<https://d-nb.info/gnd/1047806894> a acdh:Organisation ;
+    acdh:hasTitle "Hundertwasser Gemeinnützige Privatstiftung"@de .
+
 <https://d-nb.info/gnd/1107600839> a acdh:Person ;
     acdh:hasFirstName "Mia"@und ;
     acdh:hasLastName "Williams"@und ;
@@ -528,6 +737,11 @@ acdhi:gertrudammerer a acdh:Person ;
 
 <https://sws.geonames.org/2988507/> a acdh:Place ;
     acdh:hasTitle "Paris"@de .
+
+<https://d-nb.info/gnd/137834675> a acdh:Person ;
+    acdh:hasFirstName "Miriam"@und ;
+    acdh:hasLastName "Dehne"@und ;
+    acdh:hasTitle "Miriam Dehne"@und .
 
 <https://sws.geonames.org/11612751/> a acdh:Place ;
     acdh:hasTitle "Berlin (West)"@de .
@@ -548,6 +762,11 @@ acdhi:gertrudammerer a acdh:Person ;
     acdh:hasLastName "Szigethy"@und ;
     acdh:hasTitle "Ida Szigethy"@und .
 
+<https://d-nb.info/gnd/114377502> a acdh:Person ;
+    acdh:hasFirstName "Rosa"@und ;
+    acdh:hasLastName "Pock"@und ;
+    acdh:hasTitle "Rosa Pock"@und .
+
 <https://d-nb.info/gnd/130683191> a acdh:Person ;
     acdh:hasFirstName "Ferry"@und ;
     acdh:hasLastName "Radax"@und ;
@@ -558,19 +777,48 @@ acdhi:gertrudammerer a acdh:Person ;
     acdh:hasLastName "Bayer"@und ;
     acdh:hasTitle "Traudl Bayer"@und .
 
+<https://d-nb.info/gnd/1070046302> a acdh:Person ;
+    acdh:hasFirstName "Georg"@und ;
+    acdh:hasLastName "Vogt"@und ;
+    acdh:hasTitle "Georg Vogt"@und .
+
+<https://d-nb.info/gnd/1001454-8> a acdh:Organisation ;
+    acdh:hasTitle "Austrian Academy of Sciences"@en .
+
 <https://sws.geonames.org/2761369/> a acdh:Place ;
     acdh:hasTitle "Wien"@de .
+
+<https://orcid.org/0000-0002-0636-4476> a acdh:Person ;
+    acdh:hasFirstName "Daniel"@und ;
+    acdh:hasLastName "Elsner"@und ;
+    acdh:hasTitle "Daniel Elsner"@und .
 
 <https://d-nb.info/gnd/118507753> a acdh:Person ;
     acdh:hasFirstName "Konrad"@und ;
     acdh:hasLastName "Bayer"@und ;
     acdh:hasTitle "Konrad Bayer"@und .
 
+<https://orcid.org/0009-0009-6117-8244> a acdh:Person ;
+    acdh:hasFirstName "Julius"@und ;
+    acdh:hasLastName "Handl"@und ;
+    acdh:hasTitle "Julius Handl"@und ;
+    acdh:isMemberOf acdhi:azbl .
+
 <https://orcid.org/0009-0001-4481-0967> a acdh:Person ;
     acdh:hasFirstName "Sandro"@und ;
     acdh:hasLastName "Huber"@und ;
     acdh:hasTitle "Sandro Huber"@und ;
     acdh:isMemberOf acdhi:azbl .
+
+acdhi:azbl a acdh:Organisation ;
+    acdh:hasAddressLine1 "Dannebergplatz 11/12" ;
+    acdh:hasCity "Wien"@de ;
+    acdh:hasCountry "Österreich"@de ;
+    acdh:hasDescription "Der 2021 gegründete Verein “Assoziation zum blauen Laub - Vereinigung zur Bewahrung und Verbreitung des Werks von Konrad Bayer zur Belebung von Literatur und Kunst in diesem Geist” mit Sitz in Wien betreut Werk, Stammnachlass und Bibliothek des Dichters Konrad Bayer (1932-1964). Neben der Verwaltung des auf Anfrage zugänglichen Archivs zählen zu den Vereinsaktivitäten Veranstaltungen, Editions- und Forschungsprojekte, die Bayer als bedeutenden Vertreter der Wiener Nachkriegsavantgarde einer wissenschaftlichen und literarischen Öffentlichkeit erschließen. Den Vorsitz führt Dr. Mag. Thomas Eder."@de ;
+    acdh:hasEmail "archiv@konradbayer.at" ;
+    acdh:hasPostcode "1030" ;
+    acdh:hasRegion "Wien"@de ;
+    acdh:hasTitle "Assoziation zum blauen Laub"@de .
 
 acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasActor <https://d-nb.info/gnd/118507753> ;

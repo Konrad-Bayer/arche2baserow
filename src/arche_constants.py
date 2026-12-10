@@ -493,7 +493,9 @@ def remove_all_persons_organizations() -> None:
         used_as_author_or_actor = False
         for col_uri in collections:
             if G.value(col_uri, URIRef(f'{NAMESPACES["acdh"]}hasAuthor')) == subject or \
-               G.value(col_uri, URIRef(f'{NAMESPACES["acdh"]}hasActor')) == subject:
+               G.value(col_uri, URIRef(f'{NAMESPACES["acdh"]}hasActor')) == subject or \
+               G.value(col_uri, URIRef(f'{NAMESPACES["acdh"]}hasRightsHolder')) == subject or \
+               G.value(col_uri, URIRef(f'{NAMESPACES["acdh"]}hasLicensor')) == subject:
                 used_as_author_or_actor = True
                 break
         if not used_as_author_or_actor:
@@ -551,7 +553,7 @@ subject_string_to_exclude = [
     "reyschel-kurt"
 ]
 remove_all_triples_with_subject_string(subject_string_to_exclude)
-remove_all_persons_organizations()
+# remove_all_persons_organizations()
 
 # save missing predicate uris to a json file
 add_missing_predicate_triples(URIRef(f'{NAMESPACES["acdh"]}hasMetadataCreator'),

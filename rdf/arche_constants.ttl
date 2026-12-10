@@ -36,7 +36,7 @@
     acdh:hasTitle "Peter Kubelka"@und .
 
 <https://d-nb.info/gnd/120634643> a acdh:Person ;
-    acdh:hasFirstName "SamsonD."@und ;
+    acdh:hasFirstName "Samson D."@und ;
     acdh:hasLastName "Sauerbier"@und ;
     acdh:hasTitle "Samson D. Sauerbier"@und .
 
@@ -78,7 +78,7 @@ acdhi:renateganser a acdh:Person ;
     acdh:hasTitle "Otto Walter"@und .
 
 <https://d-nb.info/gnd/137416342> a acdh:Person ;
-    acdh:hasFirstName "TheanChie"@und ;
+    acdh:hasFirstName "Thean Chie"@und ;
     acdh:hasLastName "Chan"@und ;
     acdh:hasTitle "Thean Chie Chan"@und .
 
@@ -583,7 +583,7 @@ acdhi:salomeakermann a acdh:Person ;
     acdh:hasTitle "Hannes Schneider"@und .
 
 <https://d-nb.info/gnd/118787624> a acdh:Person ;
-    acdh:hasFirstName "FritzJ."@und ;
+    acdh:hasFirstName "Fritz J."@und ;
     acdh:hasLastName "Raddatz"@und ;
     acdh:hasTitle "Fritz J. Raddatz"@und .
 
@@ -753,7 +753,7 @@ acdhi:gertrudammerer a acdh:Person ;
     acdh:hasTitle "Monterosso al Mare"@it .
 
 <https://d-nb.info/gnd/118504533> a acdh:Person ;
-    acdh:hasFirstName "H.C."@und ;
+    acdh:hasFirstName "H. C."@und ;
     acdh:hasLastName "Artmann"@und ;
     acdh:hasTitle "H. C. Artmann"@und .
 

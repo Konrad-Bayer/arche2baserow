@@ -298,7 +298,7 @@ def create_arche_entity_triples(file: str) -> None:
             if fn == "Persons_denormalized" and str(predicate_uri).endswith("hasTitle"):
                 names = meta["Literal"].split(" ")
                 if len(names) == 3:
-                    firstname = f"{names[0]}{names[1]}"
+                    firstname = f"{names[0]} {names[1]}"
                     lastname = names[-1]
                 elif len(names) == 2:
                     firstname = names[0]

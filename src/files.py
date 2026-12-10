@@ -655,12 +655,11 @@ def align_files_with_template(files: list[dict], template: list,
     return return_list
 
 
-def extract_data_from_files(persons_dict: dict, organizations_dict: dict) -> list[dict]:
+def extract_data_from_files(persons_dict: dict, organizations_dict: dict, arche_share: str) -> list[dict]:
 
-    share = "/mnt/projects01"
     archeDir = "/ACDH_ARCHE/staging"
     projectDir = "/KonradBayer_27121/data/KB_2026_Digitale_Transformation"
-    path = f"{share}{archeDir}{projectDir}"
+    path = f"{arche_share}{archeDir}{projectDir}"
     data = list_directories_or_files(path, [], persons_dict=persons_dict, organizations_dict=organizations_dict)
 
     with open("data.json", "w") as f:
@@ -725,10 +724,12 @@ if __name__ == "__main__":
 
     data = extract_data_from_files(
         persons_dict=person_dict,
-        organizations_dict=organization_dict)
+        organizations_dict=organization_dict,
+        arche_share="/mnt/projects06")
     cols, res = create_arche_baserow()
 
     if prod:
+        sample = 100
         # collections = create_database_table(
         #     BASEROW_DB_ID,
         #     jwt_token,
@@ -744,9 +745,8 @@ if __name__ == "__main__":
         # )
         # sleep(1)
 
-        sample = 100
         os.makedirs("chunks", exist_ok=True)
-        # cols_chunks = list(chunk_list(cols, 100))
+        # cols_chunks = list(chunk_list(cols, sample))
         # for idx, chunk in enumerate(cols_chunks, start=1):
         #     fname = f"chunks/cols_chunk_{idx}.json"
         #     with open(fname, "w") as f:
@@ -770,7 +770,7 @@ if __name__ == "__main__":
         )
         sleep(1)
 
-        res_chunks = list(chunk_list(res, 100))
+        res_chunks = list(chunk_list(res, sample))
         for idx, chunk in enumerate(res_chunks, start=1):
             fname = f"chunks/res_chunk_{idx}.json"
             with open(fname, "w") as f:

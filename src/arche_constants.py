@@ -447,6 +447,44 @@ def add_license_to_all_collection_with_oaiset(predicate_uri: URIRef, default_obj
                 create_custom_triple(G, col_uri, predicate_uri, default_object)
 
 
+def remove_all_triples_with_subject_string(subject_string_to_exclude: list) -> None:
+    # exclude all triples that contain a specific subject string
+    print(f"Removing triples with subjects containing: {subject_string_to_exclude}")
+    for s in subject_string_to_exclude:
+        for subject in list(G.subjects()):
+            if s in str(subject):
+                for pred, obj in G.predicate_objects(subject):
+                    G.remove((subject, pred, obj))
+
+
+def remove_all_persons_organizations() -> None:
+    print("Removing all persons and organisations not used as authors or actors")
+    # create a list of acdh:Person and acdh:Organisation subjects
+    persons = list(G.subjects(RDF.type, URIRef(f'{NAMESPACES["acdh"]}Person')))
+    organisations = list(G.subjects(RDF.type, URIRef(f'{NAMESPACES["acdh"]}Organisation')))
+    for subject in persons + organisations:
+        # list of all acdh:Collection and acdh:Resource subjects
+        collections = list(G.subjects(RDF.type, URIRef(f'{NAMESPACES["acdh"]}Collection')))
+        resources = list(G.subjects(RDF.type, URIRef(f'{NAMESPACES["acdh"]}Resource')))
+        # predicate = acdh:hasAuthor or acdh:hasActor
+        # if subject is not used as an author or actor in any collection or resource, remove it
+        used_as_author_or_actor = False
+        for col_uri in collections:
+            if G.value(col_uri, URIRef(f'{NAMESPACES["acdh"]}hasAuthor')) == subject or \
+               G.value(col_uri, URIRef(f'{NAMESPACES["acdh"]}hasActor')) == subject:
+                used_as_author_or_actor = True
+                break
+        if not used_as_author_or_actor:
+            for res_uri in resources:
+                if G.value(res_uri, URIRef(f'{NAMESPACES["acdh"]}hasAuthor')) == subject or \
+                   G.value(res_uri, URIRef(f'{NAMESPACES["acdh"]}hasActor')) == subject:
+                    used_as_author_or_actor = True
+                    break
+        if not used_as_author_or_actor:
+            for pred, obj in G.predicate_objects(subject):
+                G.remove((subject, pred, obj))
+
+
 # load metadata json files
 with open("json_dumps/Project_denormalized.json", "r") as f:
     metadata = json.load(f)
@@ -472,6 +510,26 @@ ALL_CONSTANTS = [
 # constant triples
 for constant in ALL_CONSTANTS:
     create_arche_constants_triples(constant)
+
+# remove triples with specific subject strings for missing copy rights
+subject_string_to_exclude = [
+    "boeckelmann-frank",
+    "blumer-giovanni",
+    "kubelka-peter",
+    "chruxin-christian",
+    "aratym-hubert",
+    "gerhardt-renate",
+    "fietkau-wolfgang",
+    "breicha-otto",
+    "simmen-rene",
+    "kurt-desch-verlag",
+    "sauerbier-sd",
+    "sauerbier-samson-d",
+    "reischl-kurt",
+    "reyschel-kurt"
+]
+remove_all_triples_with_subject_string(subject_string_to_exclude)
+remove_all_persons_organizations()
 
 # save missing predicate uris to a json file
 add_missing_predicate_triples(URIRef(f'{NAMESPACES["acdh"]}hasMetadataCreator'),

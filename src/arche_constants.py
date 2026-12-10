@@ -295,6 +295,28 @@ def create_arche_entity_triples(file: str) -> None:
                     literal=meta["Literal"],
                     literal_lang=meta["Language"]
                 )
+            if fn == "Persons_denormalized" and str(predicate_uri).endswith("hasTitle"):
+                names = meta["Literal"].split(" ")
+                if len(names) == 3:
+                    firstname = f"{names[0]}{names[1]}"
+                    lastname = names[-1]
+                elif len(names) == 2:
+                    firstname = names[0]
+                    lastname = names[-1]
+                else:
+                    raise ValueError(f"Unexpected os.name format: {meta['Literal']}")
+                create_custom_triple(
+                    G,
+                    subject_uri,
+                    URIRef(f'{NAMESPACES["acdh"]}hasLastName'),
+                    Literal(lastname, lang=meta["Language"])
+                )
+                create_custom_triple(
+                    G,
+                    subject_uri,
+                    URIRef(f'{NAMESPACES["acdh"]}hasFirstName'),
+                    Literal(firstname, lang=meta["Language"])
+                )
 
 
 def inherit_rights_from_parent_collection() -> None:

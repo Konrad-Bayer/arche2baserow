@@ -3,6 +3,8 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://d-nb.info/gnd/118764195> a acdh:Person ;
+    acdh:hasFirstName "Otto"@und ;
+    acdh:hasLastName "Walter"@und ;
     acdh:hasTitle "Otto Walter"@und .
 
 <https://d-nb.info/gnd/18951-0> a acdh:Organisation ;
@@ -66,33 +68,49 @@
     acdh:hasTitle "Städtische Büchereien Wien"@de .
 
 <https://d-nb.info/gnd/124562132> a acdh:Person ;
+    acdh:hasFirstName "Hanspeter"@und ;
+    acdh:hasLastName "Krüger"@und ;
     acdh:hasTitle "Hanspeter Krüger"@und .
 
 <https://d-nb.info/gnd/1391068998> a acdh:Organisation ;
     acdh:hasTitle "Eröffnungen"@de .
 
 <https://d-nb.info/gnd/118536133> a acdh:Person ;
+    acdh:hasFirstName "Gerhard"@und ;
+    acdh:hasLastName "Fritsch"@und ;
     acdh:hasTitle "Gerhard Fritsch"@und .
 
 acdhi:wrkf a acdh:Organisation ;
     acdh:hasTitle "Wiener Kunstfonds"@de .
 
 <https://d-nb.info/gnd/118570595> a acdh:Person ;
+    acdh:hasFirstName "Serge"@und ;
+    acdh:hasLastName "Stauffer"@und ;
     acdh:hasTitle "Serge Stauffer"@und .
 
 <https://d-nb.info/gnd/11869636X> a acdh:Person ;
+    acdh:hasFirstName "Eugen"@und ;
+    acdh:hasLastName "Gomringer"@und ;
     acdh:hasTitle "Eugen Gomringer"@und .
 
 <https://d-nb.info/gnd/118752197> a acdh:Person ;
+    acdh:hasFirstName "Daniel"@und ;
+    acdh:hasLastName "Spoerri"@und ;
     acdh:hasTitle "Daniel Spoerri"@und .
 
 <https://d-nb.info/gnd/119159155> a acdh:Person ;
+    acdh:hasFirstName "Pierre"@und ;
+    acdh:hasLastName "Garnier"@und ;
     acdh:hasTitle "Pierre Garnier"@und .
 
 <https://d-nb.info/gnd/119369125> a acdh:Person ;
+    acdh:hasFirstName "Friedrich"@und ;
+    acdh:hasLastName "Achleitner"@und ;
     acdh:hasTitle "Friedrich Achleitner"@und .
 
 <https://d-nb.info/gnd/120669927> a acdh:Person ;
+    acdh:hasFirstName "Michel"@und ;
+    acdh:hasLastName "Würthle"@und ;
     acdh:hasTitle "Michel Würthle"@und .
 
 <https://d-nb.info/gnd/300755-8> a acdh:Organisation ;
@@ -111,6 +129,8 @@ acdhi:wrkf a acdh:Organisation ;
     acdh:hasTitle "Dortmund"@de .
 
 <http://www.wikidata.org/entity/Q1039376> a acdh:Person ;
+    acdh:hasFirstName "Karl"@und ;
+    acdh:hasLastName "Laszlo"@und ;
     acdh:hasTitle "Karl Laszlo"@und .
 
 <http://www.wikidata.org/entity/Q694468> a acdh:Organisation ;
@@ -120,12 +140,18 @@ acdhi:wrkf a acdh:Organisation ;
     acdh:hasTitle "Österreichisches Kulturzentrum"@de .
 
 <https://d-nb.info/gnd/117376663> a acdh:Person ;
+    acdh:hasFirstName "Kurt"@und ;
+    acdh:hasLastName "Sigel"@und ;
     acdh:hasTitle "Kurt Sigel"@und .
 
 <https://d-nb.info/gnd/119131927> a acdh:Person ;
+    acdh:hasFirstName "Stanley"@und ;
+    acdh:hasLastName "Brouwn"@und ;
     acdh:hasTitle "Stanley Brouwn"@und .
 
 <https://d-nb.info/gnd/130281336> a acdh:Person ;
+    acdh:hasFirstName "Julius"@und ;
+    acdh:hasLastName "Pupp"@und ;
     acdh:hasTitle "Julius Pupp"@und .
 
 <https://d-nb.info/gnd/2016758-1> a acdh:Organisation ;
@@ -135,6 +161,8 @@ acdhi:wrkf a acdh:Organisation ;
     acdh:hasTitle "Sandbergs Bokhandel"@se .
 
 acdhi:berndmueller a acdh:Person ;
+    acdh:hasFirstName "Bernd"@und ;
+    acdh:hasLastName "Müller"@und ;
     acdh:hasTitle "Bernd Müller"@und .
 
 <https://sws.geonames.org/1850147/> a acdh:Place ;
@@ -192,12 +220,16 @@ acdhi:berndmueller a acdh:Person ;
     acdh:hasTitle "Hinterstoder"@de .
 
 <https://d-nb.info/gnd/118807234> a acdh:Person ;
+    acdh:hasFirstName "Oswald"@und ;
+    acdh:hasLastName "Wiener"@und ;
     acdh:hasTitle "Oswald Wiener"@und .
 
 <https://d-nb.info/gnd/5084733-8> a acdh:Organisation ;
     acdh:hasTitle "Deutscher Rundfunk"@de .
 
 acdhi:arminakermann a acdh:Person ;
+    acdh:hasFirstName "Armin"@und ;
+    acdh:hasLastName "Akermann"@und ;
     acdh:hasTitle "Armin Akermann"@und .
 
 <https://sws.geonames.org/2661604/> a acdh:Place ;
@@ -228,9 +260,13 @@ acdhi:arminakermann a acdh:Person ;
     acdh:hasTitle "Bundesministerium für Unterricht"@de .
 
 <https://d-nb.info/gnd/118556894> a acdh:Person ;
+    acdh:hasFirstName "Ernst"@und ;
+    acdh:hasLastName "Jandl"@und ;
     acdh:hasTitle "Ernst Jandl"@und .
 
 <https://d-nb.info/gnd/118570757> a acdh:Person ;
+    acdh:hasFirstName "Heinrich-Maria"@und ;
+    acdh:hasLastName "Ledig-Rowohlt"@und ;
     acdh:hasTitle "Heinrich-Maria Ledig-Rowohlt"@und .
 
 <https://d-nb.info/gnd/2007034-2> a acdh:Organisation ;
@@ -240,9 +276,13 @@ acdhi:abschnitte-zeitschrift a acdh:Organisation ;
     acdh:hasTitle "Abschnitte"@de .
 
 acdhi:charlyreisinger a acdh:Person ;
+    acdh:hasFirstName "Charly"@und ;
+    acdh:hasLastName "Reisinger"@und ;
     acdh:hasTitle "Charly Reisinger"@und .
 
 acdhi:eckhartlautenschlager a acdh:Person ;
+    acdh:hasFirstName "Eckhart"@und ;
+    acdh:hasLastName "Lautenschlager"@und ;
     acdh:hasTitle "Eckhart Lautenschlager"@und .
 
 <https://sws.geonames.org/2775020/> a acdh:Place ;
@@ -261,6 +301,8 @@ acdhi:eckhartlautenschlager a acdh:Person ;
     acdh:hasTitle "Ernstbrunn"@de .
 
 <https://d-nb.info/gnd/1019301007> a acdh:Person ;
+    acdh:hasFirstName "Robert"@und ;
+    acdh:hasLastName "Klemmer"@und ;
     acdh:hasTitle "Robert Klemmer"@und .
 
 acdhi:werkstatt-schlemmer a acdh:Organisation ;
@@ -276,9 +318,13 @@ acdhi:werkstatt-schlemmer a acdh:Organisation ;
     acdh:hasTitle "Feldkirchen"@de .
 
 <https://d-nb.info/gnd/104972061X> a acdh:Person ;
+    acdh:hasFirstName "Helgard"@und ;
+    acdh:hasLastName "Kremin"@und ;
     acdh:hasTitle "Helgard Kremin"@und .
 
 <https://d-nb.info/gnd/118850237> a acdh:Person ;
+    acdh:hasFirstName "Peter"@und ;
+    acdh:hasLastName "Henisch"@und ;
     acdh:hasTitle "Peter Henisch"@und .
 
 acdhi:alpha-verlag a acdh:Organisation ;
@@ -288,6 +334,8 @@ acdhi:alpha-verlag a acdh:Organisation ;
     acdh:hasTitle "Hessischer Rundfunk"@de .
 
 <https://d-nb.info/gnd/116122781> a acdh:Person ;
+    acdh:hasFirstName "Jes"@und ;
+    acdh:hasLastName "Petersen"@und ;
     acdh:hasTitle "Jes Petersen"@und .
 
 <https://sws.geonames.org/2658822/> a acdh:Place ;
@@ -309,6 +357,8 @@ acdhi:alpha-verlag a acdh:Organisation ;
     acdh:hasTitle "Ferdinand Kleinmayr Verlag"@de .
 
 <https://d-nb.info/gnd/119063336> a acdh:Person ;
+    acdh:hasFirstName "Alfred"@und ;
+    acdh:hasLastName "Kolleritsch"@und ;
     acdh:hasTitle "Alfred Kolleritsch"@und .
 
 <https://sws.geonames.org/2825297/> a acdh:Place ;
@@ -327,6 +377,8 @@ acdhi:alpha-verlag a acdh:Organisation ;
     acdh:hasTitle "Klagenfurt"@de .
 
 acdhi:alexanderhimpel a acdh:Person ;
+    acdh:hasFirstName "Alexander"@und ;
+    acdh:hasLastName "Himpel"@und ;
     acdh:hasTitle "Alexander Himpel"@und .
 
 <https://sws.geonames.org/2673730/> a acdh:Place ;
@@ -336,6 +388,8 @@ acdhi:alexanderhimpel a acdh:Person ;
     acdh:hasTitle "Hagenberg"@de .
 
 acdhi:arlettebarre a acdh:Person ;
+    acdh:hasFirstName "Arlette"@und ;
+    acdh:hasLastName "Barré"@und ;
     acdh:hasTitle "Arlette Barré"@und .
 
 <https://sws.geonames.org/2911298/> a acdh:Place ;
@@ -348,9 +402,13 @@ acdhi:arlettebarre a acdh:Person ;
     acdh:hasTitle "Süddeutscher Rundfunk"@de .
 
 <https://d-nb.info/gnd/101953625X> a acdh:Person ;
+    acdh:hasFirstName "Hannes"@und ;
+    acdh:hasLastName "Schneider"@und ;
     acdh:hasTitle "Hannes Schneider"@und .
 
 <https://d-nb.info/gnd/118787624> a acdh:Person ;
+    acdh:hasFirstName "FritzJ."@und ;
+    acdh:hasLastName "Raddatz"@und ;
     acdh:hasTitle "Fritz J. Raddatz"@und .
 
 acdhi:reuss-gueterdirektion a acdh:Organisation ;
@@ -360,21 +418,29 @@ acdhi:reuss-gueterdirektion a acdh:Organisation ;
     acdh:hasTitle "Deutsche Schillergesellschaft"@de .
 
 acdhi:maschawossilus a acdh:Person ;
+    acdh:hasFirstName "Mascha"@und ;
+    acdh:hasLastName "Wossilus"@und ;
     acdh:hasTitle "Mascha Wossilus"@und .
 
 <https://d-nb.info/gnd/1008658-4> a acdh:Organisation ;
     acdh:hasTitle "Radio Bremen"@de .
 
 acdhi:heinznoah a acdh:Person ;
+    acdh:hasFirstName "Heinz"@und ;
+    acdh:hasLastName "Noah"@und ;
     acdh:hasTitle "Heinz Noah"@und .
 
 <https://d-nb.info/gnd/116053232> a acdh:Person ;
+    acdh:hasFirstName "Paul"@und ;
+    acdh:hasLastName "Patera"@und ;
     acdh:hasTitle "Paul Patera"@und .
 
 <https://sws.geonames.org/2643743/> a acdh:Place ;
     acdh:hasTitle "London"@de .
 
 <https://d-nb.info/gnd/131675869> a acdh:Person ;
+    acdh:hasFirstName "Siegfried"@und ;
+    acdh:hasLastName "Pflegerl"@und ;
     acdh:hasTitle "Siegfried Pflegerl"@und .
 
 <https://d-nb.info/gnd/10078672-8> a acdh:Organisation ;
@@ -384,18 +450,26 @@ acdhi:heinznoah a acdh:Person ;
     acdh:hasTitle "Kyklos Presse"@de .
 
 acdhi:mariababos a acdh:Person ;
+    acdh:hasFirstName "Maria"@und ;
+    acdh:hasLastName "Babos"@und ;
     acdh:hasTitle "Maria Babos"@und .
 
 <https://sws.geonames.org/2910831/> a acdh:Place ;
     acdh:hasTitle "Hannover"@de .
 
 <https://d-nb.info/gnd/13525728X> a acdh:Person ;
+    acdh:hasFirstName "Wilhelm"@und ;
+    acdh:hasLastName "Adams"@und ;
     acdh:hasTitle "Wilhelm Adams"@und .
 
 <https://d-nb.info/gnd/1027332765> a acdh:Person ;
+    acdh:hasFirstName "Andreas"@und ;
+    acdh:hasLastName "Weitbrecht"@und ;
     acdh:hasTitle "Andreas Weitbrecht"@und .
 
 <https://d-nb.info/gnd/118554786> a acdh:Person ;
+    acdh:hasFirstName "Friedensreich"@und ;
+    acdh:hasLastName "Hundertwasser"@und ;
     acdh:hasTitle "Friedensreich Hundertwasser"@und .
 
 <https://sws.geonames.org/2934246/> a acdh:Place ;
@@ -411,6 +485,8 @@ acdhi:mariababos a acdh:Person ;
     acdh:hasTitle "Malmö"@sv .
 
 <https://d-nb.info/gnd/1023559056> a acdh:Person ;
+    acdh:hasFirstName "Achim"@und ;
+    acdh:hasLastName "Dehne"@und ;
     acdh:hasTitle "Achim Dehne"@und .
 
 <https://sws.geonames.org/2867714/> a acdh:Place ;
@@ -420,18 +496,28 @@ acdhi:mariababos a acdh:Person ;
     acdh:hasTitle "Zürich"@de .
 
 <https://d-nb.info/gnd/118603930> a acdh:Person ;
+    acdh:hasFirstName "Gerhard"@und ;
+    acdh:hasLastName "Rühm"@und ;
     acdh:hasTitle "Gerhard Rühm"@und .
 
 <https://d-nb.info/gnd/131602632> a acdh:Person ;
+    acdh:hasFirstName "Ingrid"@und ;
+    acdh:hasLastName "Schuppan"@und ;
     acdh:hasTitle "Ingrid Schuppan"@und .
 
 acdhi:ginasedlaczek a acdh:Person ;
+    acdh:hasFirstName "Gina"@und ;
+    acdh:hasLastName "Sedlaczek"@und ;
     acdh:hasTitle "Gina Sedlaczek"@und .
 
 <https://d-nb.info/gnd/1107600839> a acdh:Person ;
+    acdh:hasFirstName "Mia"@und ;
+    acdh:hasLastName "Williams"@und ;
     acdh:hasTitle "Mia Williams"@und .
 
 acdhi:gertrudammerer a acdh:Person ;
+    acdh:hasFirstName "Gertrud"@und ;
+    acdh:hasLastName "Ammerer"@und ;
     acdh:hasTitle "Gertrud Ammerer"@und .
 
 <https://d-nb.info/gnd/2020461-9> a acdh:Organisation ;
@@ -453,24 +539,36 @@ acdhi:gertrudammerer a acdh:Person ;
     acdh:hasTitle "Monterosso al Mare"@it .
 
 <https://d-nb.info/gnd/118504533> a acdh:Person ;
+    acdh:hasFirstName "H.C."@und ;
+    acdh:hasLastName "Artmann"@und ;
     acdh:hasTitle "H. C. Artmann"@und .
 
 <https://d-nb.info/gnd/1080128433> a acdh:Person ;
+    acdh:hasFirstName "Ida"@und ;
+    acdh:hasLastName "Szigethy"@und ;
     acdh:hasTitle "Ida Szigethy"@und .
 
 <https://d-nb.info/gnd/130683191> a acdh:Person ;
+    acdh:hasFirstName "Ferry"@und ;
+    acdh:hasLastName "Radax"@und ;
     acdh:hasTitle "Ferry Radax"@und .
 
 <http://www.wikidata.org/entity/Q108811535> a acdh:Person ;
+    acdh:hasFirstName "Traudl"@und ;
+    acdh:hasLastName "Bayer"@und ;
     acdh:hasTitle "Traudl Bayer"@und .
 
 <https://sws.geonames.org/2761369/> a acdh:Place ;
     acdh:hasTitle "Wien"@de .
 
 <https://d-nb.info/gnd/118507753> a acdh:Person ;
+    acdh:hasFirstName "Konrad"@und ;
+    acdh:hasLastName "Bayer"@und ;
     acdh:hasTitle "Konrad Bayer"@und .
 
 <https://orcid.org/0009-0001-4481-0967> a acdh:Person ;
+    acdh:hasFirstName "Sandro"@und ;
+    acdh:hasLastName "Huber"@und ;
     acdh:hasTitle "Sandro Huber"@und ;
     acdh:isMemberOf acdhi:azbl .
 
@@ -60831,7 +60929,6 @@ acdhi:konradbayer a acdh:TopCollection ;
         "Postkarte"@de,
         "Wiener Gruppe"@de ;
     acdh:hasTag "TEXT"@und ;
-    acdh:hasTitle "Postkarte an Konrad Bayer von H.C. Artmann, 1958"@de ;
     acdh:isPartOf <https://id.acdh.oeaw.ac.at/konradbayer/korrespondenz/korrespondenz_bayer-konrad_artmann-hans-carl> .
 
 <https://id.acdh.oeaw.ac.at/konradbayer/korrespondenz/an-bayer-konrad_von-artmann-hans-carl_1958-05-16> a acdh:Collection ;

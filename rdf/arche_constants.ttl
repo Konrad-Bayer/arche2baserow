@@ -1831,7 +1831,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasLicensor acdhi:azbl ;
     acdh:hasMetadataCreator <https://orcid.org/0009-0001-4481-0967>,
         <https://orcid.org/0009-0009-6117-8244> ;
-    acdh:hasNextItem <https://id.acdh.oeaw.ac.at/konradbayer/kalender/l023_taschenkalender-1953/Thumbs.db> ;
     acdh:hasOwner <https://d-nb.info/gnd/1001454-8> ;
     acdh:hasPid "create" ;
     acdh:hasRelatedDiscipline <https://vocabs.acdh.oeaw.ac.at/oefosdisciplines/602003>,

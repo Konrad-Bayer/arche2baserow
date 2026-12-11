@@ -61177,6 +61177,7 @@ acdhi:konradbayer a acdh:TopCollection ;
         "Postkarte"@de,
         "Wiener Gruppe"@de ;
     acdh:hasTag "TEXT"@und ;
+    acdh:hasTitle "Postkarte an Konrad Bayer von H.C. Artmann, 1958"@de ;
     acdh:isPartOf <https://id.acdh.oeaw.ac.at/konradbayer/korrespondenz/korrespondenz_bayer-konrad_artmann-hans-carl> .
 
 <https://id.acdh.oeaw.ac.at/konradbayer/korrespondenz/an-bayer-konrad_von-artmann-hans-carl_1958-05-16> a acdh:Collection ;

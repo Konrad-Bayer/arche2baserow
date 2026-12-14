@@ -60809,8 +60809,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1965-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1965-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70156,8 +70154,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1961-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1961-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70247,8 +70243,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1954-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1954-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70278,8 +70272,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1963-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1963-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70309,8 +70301,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1961-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1961-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70340,8 +70330,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1960-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1960-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70371,8 +70359,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1959-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1959-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70402,8 +70388,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1956-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1956-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70433,8 +70417,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1957-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1957-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70464,8 +70446,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1962-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1962-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70495,8 +70475,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1958-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1958-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70526,8 +70504,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1964-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1964-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;
@@ -70557,8 +70533,6 @@ acdhi:konradbayer a acdh:TopCollection ;
     acdh:hasContact acdhi:azbl ;
     acdh:hasCoverageEndDate "1953-12-31"^^xsd:date ;
     acdh:hasCoverageStartDate "1953-01-01"^^xsd:date ;
-    acdh:hasCreator <https://orcid.org/0009-0001-4481-0967>,
-        <https://orcid.org/0009-0009-6117-8244> ;
     acdh:hasCurator <https://orcid.org/0000-0002-0636-4476> ;
     acdh:hasDepositor acdhi:azbl ;
     acdh:hasDigitisingAgent acdhi:azbl ;

@@ -476,6 +476,8 @@ def list_directories_or_files(
         print(f"Processing: {name}")
         next_item = content[idx + 1] if idx + 1 < len(content) else None
         next_item_name = os.path.basename(next_item).strip() if next_item else None
+        if next_item_name and not filter_invalid_filenames(next_item_name):
+            next_item_name = None
 
         author_pers = []
         author_org = []

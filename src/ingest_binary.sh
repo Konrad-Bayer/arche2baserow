@@ -11,5 +11,5 @@ docker run \
   https://arche-curation.acdh-dev.oeaw.ac.at/api \
   $ARCHE_LOGIN \
   $ARCHE_PASSWORD \
-  --skip not_exist \
+  --skip not_exist directory special \
   2>&1 | tee ./meta/import_binary.log

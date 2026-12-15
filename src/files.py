@@ -194,7 +194,7 @@ def create_template_lists(ids: int,
                 object_uri_persons = [4, 5]  # Julius, Sandro
 
             case "hasOwner":
-                object_uri_organizations = [1]  # ÖAW
+                object_uri_organizations = [2]  # AZBL
 
             case "hasSubject":
                 if item["collection"] == "korrespondenz":

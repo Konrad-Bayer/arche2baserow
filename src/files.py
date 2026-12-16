@@ -137,9 +137,9 @@ def create_template_lists(ids: int,
             case "hasCurator":
                 object_uri_persons = [2]  # Daniel Elsner
 
-            case "hasPid":
-                literal = "create"
-                lang = "na"
+            # case "hasPid":
+            #     literal = "create"
+            #     lang = "na"
 
             case "hasActor":
                 if item["type"] == "Collection":
@@ -163,12 +163,21 @@ def create_template_lists(ids: int,
             case "hasLicense":
                 object_uri_vocabs = [56]  # CC BY 4.0
 
-            case "hasRightsHolder" | "hasLicensor":
+            case "hasLicensor":
                 if item["collection"] == "kalender":
                     object_uri_organizations = [2]  # Blaues Laub
+                    object_uri_persons = [7]  # Renate Ganser
                 else:
                     if "von-bayer-konrad" in item["identifier"] or "von-bayer-traudl" in item["identifier"]:
-                        object_uri_organizations = [2]  # Blaues Laub
+                        object_uri_organizations = [2]  # Blaues Laub, Renate Ganser
+                        object_uri_persons = [7]  # Renate Ganser
+
+            case "hasRightsHolder":
+                if item["collection"] == "kalender":
+                    object_uri_persons = [7]  # Renate Ganser
+                else:
+                    if "von-bayer-konrad" in item["identifier"] or "von-bayer-traudl" in item["identifier"]:
+                        object_uri_persons = [7]  # Renate Ganser
 
             case "hasCategory":
                 object_uri_vocabs = [2]  # image
@@ -715,7 +724,7 @@ def entities_dict(entities: dict[str, dict]) -> dict[str, int]:
 
 
 if __name__ == "__main__":
-    prod = False  # Set to True to upload data to Baserow
+    prod = True  # Set to True to upload data to Baserow
     with open("json_dumps/Persons.json", "r") as f:
         persons = json.load(f)
     person_dict = entities_dict(persons)

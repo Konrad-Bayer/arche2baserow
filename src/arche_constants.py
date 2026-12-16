@@ -123,6 +123,10 @@ def get_literal(
     Create a Literal with or without language from a string.
     """
     if isinstance(literal, str) and len(literal) > 0:
+
+        if "check" in literal:  # remove after debugging
+            return
+
         if isinstance(literal_lang, str) and len(literal_lang) > 0:
             if literal_lang != LANG_SPECIAL_TOKEN:
                 create_custom_triple(G, subject_uri, predicate_uri, Literal(literal, lang=literal_lang))
@@ -432,7 +436,12 @@ def get_collection_subjects_missing_predicate(predicate_uri: URIRef) -> list[URI
     return missing_subjects
 
 
-def add_missing_predicate_triples(predicate_uri: URIRef, default_object: URIRef) -> None:
+def add_missing_predicate_triples(
+    predicate_uri: URIRef,
+    default_object: URIRef,
+    default_object2: URIRef = None,
+    double: bool = False
+) -> None:
     """
     Add the given predicate with the default object to all Collection subjects missing it.
     """
@@ -451,6 +460,8 @@ def add_missing_predicate_triples(predicate_uri: URIRef, default_object: URIRef)
                 create_custom_triple(G, subject_uri, predicate_uri, object_uri)
             else:
                 create_custom_triple(G, subject_uri, predicate_uri, default_object)
+            if double:
+                create_custom_triple(G, subject_uri, predicate_uri, default_object2)
 
 
 def add_license_to_all_collection_with_oaiset(predicate_uri: URIRef, default_object: URIRef) -> None:
@@ -558,10 +569,15 @@ remove_all_triples_with_subject_string(subject_string_to_exclude)
 # save missing predicate uris to a json file
 add_missing_predicate_triples(URIRef(f'{NAMESPACES["acdh"]}hasMetadataCreator'),
                               URIRef(f'{NAMESPACES["acdhi"]}kplatzhalter'))
+
 add_missing_predicate_triples(URIRef(f'{NAMESPACES["acdh"]}hasRightsHolder'),
-                              URIRef(f'{NAMESPACES["acdhi"]}azbl'))
+                              URIRef(f'{NAMESPACES["acdhi"]}renateganser'))
+
 add_missing_predicate_triples(URIRef(f'{NAMESPACES["acdh"]}hasLicensor'),
-                              URIRef(f'{NAMESPACES["acdhi"]}azbl'))
+                              URIRef(f'{NAMESPACES["acdhi"]}azbl'),
+                              URIRef(f'{NAMESPACES["acdhi"]}renateganser'),
+                              double=True)
+
 add_license_to_all_collection_with_oaiset(URIRef(f'{NAMESPACES["acdh"]}hasLicense'),
                                           URIRef("https://vocabs.acdh.oeaw.ac.at/archelicenses/cc-by-4-0"))
 

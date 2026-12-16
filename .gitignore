@@ -134,7 +134,7 @@ dmypy.json
 
 /out
 /json_dumps_local
-/json_dumps
+/json_dumps*
 .secret.env
 test.sh
 /chunks
